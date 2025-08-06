@@ -1,0 +1,53 @@
+
+body{
+  font-family: "DM Sans", sans-serif;
+  background-color: #e2eaec;
+  width: auto;
+}
+
+#titulo{
+    color: #071b1e;
+    text-align: center;
+    margin: 100px;
+    padding: 20px;
+    background-color: #b8e4ea;
+}
+
+img{
+    margin-bottom: 120px;
+    
+}
+
+section{
+    text-align: center;
+    padding: 20px;
+}
+
+.descripcion{
+    font-size: 20px;
+    margin: 20px;
+    color: #071b1e;
+}
+
+#mensaje-footer{
+    color: #071b1e;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: #60969b;
+    color: #071b1e;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #416a71;
+}
+
+footer{
+    padding: 20px;
+    margin: 120px;
+    background-color: #b8e4ea;
+    text-align: center;
+}
